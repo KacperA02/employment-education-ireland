@@ -1,168 +1,488 @@
-Year,AgeGroup,EducationGroup,EmploymentRate
-2019,All ages,No Leaving Certificate,52.8
-2019,All ages,Leaving Certificate Completed,72.3
-2019,All ages,Third Level,84.9
-2019,20 - 24,No Leaving Certificate,29.5
-2019,20 - 24,Leaving Certificate Completed,62.0
-2019,20 - 24,Third Level,80.6
-2019,25 - 29,No Leaving Certificate,45.3
-2019,25 - 29,Leaving Certificate Completed,74.4
-2019,25 - 29,Third Level,86.4
-2019,30 - 34,No Leaving Certificate,51.6
-2019,30 - 34,Leaving Certificate Completed,77.3
-2019,30 - 34,Third Level,88.0
-2019,35 - 39,No Leaving Certificate,54.7
-2019,35 - 39,Leaving Certificate Completed,78.7
-2019,35 - 39,Third Level,88.4
-2019,40 - 44,No Leaving Certificate,55.3
-2019,40 - 44,Leaving Certificate Completed,77.9
-2019,40 - 44,Third Level,88.1
-2019,45 - 49,No Leaving Certificate,60.0
-2019,45 - 49,Leaving Certificate Completed,78.3
-2019,45 - 49,Third Level,87.6
-2019,50 - 54,No Leaving Certificate,58.3
-2019,50 - 54,Leaving Certificate Completed,76.2
-2019,50 - 54,Third Level,87.1
-2019,55 - 59,No Leaving Certificate,56.1
-2019,55 - 59,Leaving Certificate Completed,70.5
-2019,55 - 59,Third Level,79.4
-2019,60 - 64,No Leaving Certificate,45.3
-2019,60 - 64,Leaving Certificate Completed,57.0
-2019,60 - 64,Third Level,58.7
-2020,All ages,No Leaving Certificate,50.4
-2020,All ages,Leaving Certificate Completed,66.8
-2020,All ages,Third Level,82.7
-2020,20 - 24,No Leaving Certificate,31.9
-2020,20 - 24,Leaving Certificate Completed,52.2
-2020,20 - 24,Third Level,71.6
-2020,25 - 29,No Leaving Certificate,32.1
-2020,25 - 29,Leaving Certificate Completed,66.9
-2020,25 - 29,Third Level,82.5
-2020,30 - 34,No Leaving Certificate,51.3
-2020,30 - 34,Leaving Certificate Completed,68.6
-2020,30 - 34,Third Level,86.9
-2020,35 - 39,No Leaving Certificate,49.4
-2020,35 - 39,Leaving Certificate Completed,72.6
-2020,35 - 39,Third Level,86.2
-2020,40 - 44,No Leaving Certificate,54.3
-2020,40 - 44,Leaving Certificate Completed,75.7
-2020,40 - 44,Third Level,85.7
-2020,45 - 49,No Leaving Certificate,58.7
-2020,45 - 49,Leaving Certificate Completed,76.0
-2020,45 - 49,Third Level,86.4
-2020,50 - 54,No Leaving Certificate,58.1
-2020,50 - 54,Leaving Certificate Completed,72.6
-2020,50 - 54,Third Level,85.5
-2020,55 - 59,No Leaving Certificate,54.2
-2020,55 - 59,Leaving Certificate Completed,68.1
-2020,55 - 59,Third Level,78.6
-2020,60 - 64,No Leaving Certificate,42.7
-2020,60 - 64,Leaving Certificate Completed,55.0
-2020,60 - 64,Third Level,59.1
-2021,All ages,No Leaving Certificate,52.1
-2021,All ages,Leaving Certificate Completed,69.7
-2021,All ages,Third Level,85.2
-2021,20 - 24,Leaving Certificate Completed,60.8
-2021,20 - 24,Third Level,75.7
-2021,25 - 29,Leaving Certificate Completed,69.1
-2021,25 - 29,Third Level,89.0
-2021,30 - 34,Leaving Certificate Completed,73.6
-2021,30 - 34,Third Level,87.8
-2021,35 - 39,No Leaving Certificate,64.2
-2021,35 - 39,Leaving Certificate Completed,72.7
-2021,35 - 39,Third Level,87.9
-2021,40 - 44,No Leaving Certificate,54.3
-2021,40 - 44,Leaving Certificate Completed,77.8
-2021,40 - 44,Third Level,88.8
-2021,45 - 49,No Leaving Certificate,53.2
-2021,45 - 49,Leaving Certificate Completed,75.8
-2021,45 - 49,Third Level,88.3
-2021,50 - 54,No Leaving Certificate,53.6
-2021,50 - 54,Leaving Certificate Completed,74.3
-2021,50 - 54,Third Level,87.5
-2021,55 - 59,No Leaving Certificate,59.4
-2021,55 - 59,Leaving Certificate Completed,69.4
-2021,55 - 59,Third Level,81.1
-2021,60 - 64,No Leaving Certificate,39.5
-2021,60 - 64,Leaving Certificate Completed,56.6
-2021,60 - 64,Third Level,59.0
-2022,All ages,No Leaving Certificate,53.5
-2022,All ages,Leaving Certificate Completed,73.0
-2022,All ages,Third Level,87.4
-2022,20 - 24,Leaving Certificate Completed,62.4
-2022,20 - 24,Third Level,82.2
-2022,25 - 29,Leaving Certificate Completed,72.8
-2022,25 - 29,Third Level,91.2
-2022,30 - 34,Leaving Certificate Completed,74.2
-2022,30 - 34,Third Level,90.0
-2022,35 - 39,No Leaving Certificate,58.7
-2022,35 - 39,Leaving Certificate Completed,79.0
-2022,35 - 39,Third Level,88.7
-2022,40 - 44,No Leaving Certificate,59.8
-2022,40 - 44,Leaving Certificate Completed,79.8
-2022,40 - 44,Third Level,89.8
-2022,45 - 49,No Leaving Certificate,45.6
-2022,45 - 49,Leaving Certificate Completed,84.4
-2022,45 - 49,Third Level,89.8
-2022,50 - 54,No Leaving Certificate,58.7
-2022,50 - 54,Leaving Certificate Completed,78.0
-2022,50 - 54,Third Level,89.5
-2022,55 - 59,No Leaving Certificate,62.4
-2022,55 - 59,Leaving Certificate Completed,71.9
-2022,55 - 59,Third Level,85.7
-2022,60 - 64,No Leaving Certificate,46.8
-2022,60 - 64,Leaving Certificate Completed,59.7
-2022,60 - 64,Third Level,63.8
-2023,All ages,No Leaving Certificate,57.9
-2023,All ages,Leaving Certificate Completed,73.9
-2023,All ages,Third Level,87.1
-2023,20 - 24,Leaving Certificate Completed,68.5
-2023,20 - 24,Third Level,83.1
-2023,25 - 29,Leaving Certificate Completed,75.5
-2023,25 - 29,Third Level,88.3
-2023,30 - 34,Leaving Certificate Completed,75.2
-2023,30 - 34,Third Level,90.0
-2023,35 - 39,No Leaving Certificate,48.8
-2023,35 - 39,Leaving Certificate Completed,75.0
-2023,35 - 39,Third Level,90.8
-2023,40 - 44,No Leaving Certificate,56.9
-2023,40 - 44,Leaving Certificate Completed,84.3
-2023,40 - 44,Third Level,90.8
-2023,45 - 49,No Leaving Certificate,61.9
-2023,45 - 49,Leaving Certificate Completed,84.0
-2023,45 - 49,Third Level,88.5
-2023,50 - 54,No Leaving Certificate,59.3
-2023,50 - 54,Leaving Certificate Completed,76.4
-2023,50 - 54,Third Level,89.1
-2023,55 - 59,No Leaving Certificate,66.8
-2023,55 - 59,Leaving Certificate Completed,68.4
-2023,55 - 59,Third Level,83.7
-2023,60 - 64,No Leaving Certificate,57.6
-2023,60 - 64,Leaving Certificate Completed,61.7
-2023,60 - 64,Third Level,63.3
-2024,All ages,No Leaving Certificate,54.7
-2024,All ages,Leaving Certificate Completed,75.5
-2024,All ages,Third Level,87.1
-2024,20 - 24,Leaving Certificate Completed,67.4
-2024,20 - 24,Third Level,81.1
-2024,25 - 29,Leaving Certificate Completed,76.7
-2024,25 - 29,Third Level,89.8
-2024,30 - 34,Leaving Certificate Completed,77.1
-2024,30 - 34,Third Level,89.5
-2024,35 - 39,Leaving Certificate Completed,81.7
-2024,35 - 39,Third Level,90.2
-2024,40 - 44,No Leaving Certificate,55.6
-2024,40 - 44,Leaving Certificate Completed,84.1
-2024,40 - 44,Third Level,89.1
-2024,45 - 49,No Leaving Certificate,63.0
-2024,45 - 49,Leaving Certificate Completed,83.4
-2024,45 - 49,Third Level,90.0
-2024,50 - 54,No Leaving Certificate,71.1
-2024,50 - 54,Leaving Certificate Completed,77.5
-2024,50 - 54,Third Level,89.3
-2024,55 - 59,No Leaving Certificate,56.1
-2024,55 - 59,Leaving Certificate Completed,75.9
-2024,55 - 59,Third Level,85.3
-2024,60 - 64,No Leaving Certificate,49.4
-2024,60 - 64,Leaving Certificate Completed,60.3
-2024,60 - 64,Third Level,65.0
+Year,AgeGroup,Sex,EducationGroup,EmploymentRate
+2019,All ages,Both sexes,No Leaving Certificate,52.8
+2019,All ages,Male,No Leaving Certificate,64.1
+2019,All ages,Female,No Leaving Certificate,37.5
+2019,All ages,Both sexes,Leaving Certificate Completed,72.3
+2019,All ages,Male,Leaving Certificate Completed,80.5
+2019,All ages,Female,Leaving Certificate Completed,63.8
+2019,All ages,Both sexes,Third Level,84.9
+2019,All ages,Male,Third Level,89.7
+2019,All ages,Female,Third Level,81.0
+2019,20 - 24,Both sexes,No Leaving Certificate,29.5
+2019,20 - 24,Male,No Leaving Certificate,32.4
+2019,20 - 24,Female,No Leaving Certificate,25.9
+2019,20 - 24,Both sexes,Leaving Certificate Completed,62.0
+2019,20 - 24,Male,Leaving Certificate Completed,64.1
+2019,20 - 24,Female,Leaving Certificate Completed,59.6
+2019,20 - 24,Both sexes,Third Level,80.6
+2019,20 - 24,Male,Third Level,80.6
+2019,20 - 24,Female,Third Level,80.5
+2019,25 - 29,Both sexes,No Leaving Certificate,45.3
+2019,25 - 29,Male,No Leaving Certificate,55.7
+2019,25 - 29,Female,No Leaving Certificate,29.4
+2019,25 - 29,Both sexes,Leaving Certificate Completed,74.4
+2019,25 - 29,Male,Leaving Certificate Completed,81.2
+2019,25 - 29,Female,Leaving Certificate Completed,66.7
+2019,25 - 29,Both sexes,Third Level,86.4
+2019,25 - 29,Male,Third Level,88.7
+2019,25 - 29,Female,Third Level,84.4
+2019,30 - 34,Both sexes,No Leaving Certificate,51.6
+2019,30 - 34,Male,No Leaving Certificate,64.6
+2019,30 - 34,Female,No Leaving Certificate,34.2
+2019,30 - 34,Both sexes,Leaving Certificate Completed,77.3
+2019,30 - 34,Male,Leaving Certificate Completed,87.8
+2019,30 - 34,Female,Leaving Certificate Completed,65.8
+2019,30 - 34,Both sexes,Third Level,88.0
+2019,30 - 34,Male,Third Level,93.6
+2019,30 - 34,Female,Third Level,83.5
+2019,35 - 39,Both sexes,No Leaving Certificate,54.7
+2019,35 - 39,Male,No Leaving Certificate,67.6
+2019,35 - 39,Female,No Leaving Certificate,38.4
+2019,35 - 39,Both sexes,Leaving Certificate Completed,78.7
+2019,35 - 39,Male,Leaving Certificate Completed,90.0
+2019,35 - 39,Female,Leaving Certificate Completed,65.4
+2019,35 - 39,Both sexes,Third Level,88.4
+2019,35 - 39,Male,Third Level,93.9
+2019,35 - 39,Female,Third Level,84.2
+2019,40 - 44,Both sexes,No Leaving Certificate,55.3
+2019,40 - 44,Male,No Leaving Certificate,66.9
+2019,40 - 44,Female,No Leaving Certificate,40.0
+2019,40 - 44,Both sexes,Leaving Certificate Completed,77.9
+2019,40 - 44,Male,Leaving Certificate Completed,86.9
+2019,40 - 44,Female,Leaving Certificate Completed,67.1
+2019,40 - 44,Both sexes,Third Level,88.1
+2019,40 - 44,Male,Third Level,93.9
+2019,40 - 44,Female,Third Level,83.7
+2019,45 - 49,Both sexes,No Leaving Certificate,60.0
+2019,45 - 49,Male,No Leaving Certificate,69.9
+2019,45 - 49,Female,No Leaving Certificate,44.5
+2019,45 - 49,Both sexes,Leaving Certificate Completed,78.3
+2019,45 - 49,Male,Leaving Certificate Completed,87.7
+2019,45 - 49,Female,Leaving Certificate Completed,68.9
+2019,45 - 49,Both sexes,Third Level,87.6
+2019,45 - 49,Male,Third Level,93.1
+2019,45 - 49,Female,Third Level,83.1
+2019,50 - 54,Both sexes,No Leaving Certificate,58.3
+2019,50 - 54,Male,No Leaving Certificate,70.2
+2019,50 - 54,Female,No Leaving Certificate,40.4
+2019,50 - 54,Both sexes,Leaving Certificate Completed,76.2
+2019,50 - 54,Male,Leaving Certificate Completed,86.7
+2019,50 - 54,Female,Leaving Certificate Completed,67.0
+2019,50 - 54,Both sexes,Third Level,87.1
+2019,50 - 54,Male,Third Level,93.0
+2019,50 - 54,Female,Third Level,81.8
+2019,55 - 59,Both sexes,No Leaving Certificate,56.1
+2019,55 - 59,Male,No Leaving Certificate,68.4
+2019,55 - 59,Female,No Leaving Certificate,40.7
+2019,55 - 59,Both sexes,Leaving Certificate Completed,70.5
+2019,55 - 59,Male,Leaving Certificate Completed,79.6
+2019,55 - 59,Female,Leaving Certificate Completed,62.9
+2019,55 - 59,Both sexes,Third Level,79.4
+2019,55 - 59,Male,Third Level,85.2
+2019,55 - 59,Female,Third Level,74.1
+2019,60 - 64,Both sexes,No Leaving Certificate,45.3
+2019,60 - 64,Male,No Leaving Certificate,56.1
+2019,60 - 64,Female,No Leaving Certificate,31.9
+2019,60 - 64,Both sexes,Leaving Certificate Completed,57.0
+2019,60 - 64,Male,Leaving Certificate Completed,64.5
+2019,60 - 64,Female,Leaving Certificate Completed,50.1
+2019,60 - 64,Both sexes,Third Level,58.7
+2019,60 - 64,Male,Third Level,62.8
+2019,60 - 64,Female,Third Level,55.2
+2020,All ages,Both sexes,No Leaving Certificate,50.4
+2020,All ages,Male,No Leaving Certificate,61.8
+2020,All ages,Female,No Leaving Certificate,34.8
+2020,All ages,Both sexes,Leaving Certificate Completed,66.8
+2020,All ages,Male,Leaving Certificate Completed,75.7
+2020,All ages,Female,Leaving Certificate Completed,57.5
+2020,All ages,Both sexes,Third Level,82.7
+2020,All ages,Male,Third Level,87.5
+2020,All ages,Female,Third Level,78.7
+2020,20 - 24,Both sexes,No Leaving Certificate,31.9
+2020,20 - 24,Male,No Leaving Certificate,31.4
+2020,20 - 24,Female,No Leaving Certificate,32.4
+2020,20 - 24,Both sexes,Leaving Certificate Completed,52.2
+2020,20 - 24,Male,Leaving Certificate Completed,54.2
+2020,20 - 24,Female,Leaving Certificate Completed,49.7
+2020,20 - 24,Both sexes,Third Level,71.6
+2020,20 - 24,Male,Third Level,69.8
+2020,20 - 24,Female,Third Level,73.1
+2020,25 - 29,Both sexes,No Leaving Certificate,32.1
+2020,25 - 29,Male,No Leaving Certificate,40.9
+2020,25 - 29,Both sexes,Leaving Certificate Completed,66.9
+2020,25 - 29,Male,Leaving Certificate Completed,74.8
+2020,25 - 29,Female,Leaving Certificate Completed,57.1
+2020,25 - 29,Both sexes,Third Level,82.5
+2020,25 - 29,Male,Third Level,84.4
+2020,25 - 29,Female,Third Level,80.8
+2020,30 - 34,Both sexes,No Leaving Certificate,51.3
+2020,30 - 34,Male,No Leaving Certificate,61.5
+2020,30 - 34,Female,No Leaving Certificate,35.1
+2020,30 - 34,Both sexes,Leaving Certificate Completed,68.6
+2020,30 - 34,Male,Leaving Certificate Completed,82.7
+2020,30 - 34,Female,Leaving Certificate Completed,54.2
+2020,30 - 34,Both sexes,Third Level,86.9
+2020,30 - 34,Male,Third Level,92.2
+2020,30 - 34,Female,Third Level,82.4
+2020,35 - 39,Both sexes,No Leaving Certificate,49.4
+2020,35 - 39,Male,No Leaving Certificate,62.2
+2020,35 - 39,Female,No Leaving Certificate,31.8
+2020,35 - 39,Both sexes,Leaving Certificate Completed,72.6
+2020,35 - 39,Male,Leaving Certificate Completed,86.0
+2020,35 - 39,Female,Leaving Certificate Completed,58.1
+2020,35 - 39,Both sexes,Third Level,86.2
+2020,35 - 39,Male,Third Level,91.9
+2020,35 - 39,Female,Third Level,81.7
+2020,40 - 44,Both sexes,No Leaving Certificate,54.3
+2020,40 - 44,Male,No Leaving Certificate,65.1
+2020,40 - 44,Female,No Leaving Certificate,40.1
+2020,40 - 44,Both sexes,Leaving Certificate Completed,75.7
+2020,40 - 44,Male,Leaving Certificate Completed,86.6
+2020,40 - 44,Female,Leaving Certificate Completed,62.5
+2020,40 - 44,Both sexes,Third Level,85.7
+2020,40 - 44,Male,Third Level,92.4
+2020,40 - 44,Female,Third Level,80.4
+2020,45 - 49,Both sexes,No Leaving Certificate,58.7
+2020,45 - 49,Male,No Leaving Certificate,69.3
+2020,45 - 49,Female,No Leaving Certificate,42.8
+2020,45 - 49,Both sexes,Leaving Certificate Completed,76.0
+2020,45 - 49,Male,Leaving Certificate Completed,87.0
+2020,45 - 49,Female,Leaving Certificate Completed,64.8
+2020,45 - 49,Both sexes,Third Level,86.4
+2020,45 - 49,Male,Third Level,93.1
+2020,45 - 49,Female,Third Level,80.6
+2020,50 - 54,Both sexes,No Leaving Certificate,58.1
+2020,50 - 54,Male,No Leaving Certificate,69.6
+2020,50 - 54,Female,No Leaving Certificate,38.7
+2020,50 - 54,Both sexes,Leaving Certificate Completed,72.6
+2020,50 - 54,Male,Leaving Certificate Completed,82.1
+2020,50 - 54,Female,Leaving Certificate Completed,64.0
+2020,50 - 54,Both sexes,Third Level,85.5
+2020,50 - 54,Male,Third Level,89.4
+2020,50 - 54,Female,Third Level,82.1
+2020,55 - 59,Both sexes,No Leaving Certificate,54.2
+2020,55 - 59,Male,No Leaving Certificate,66.6
+2020,55 - 59,Female,No Leaving Certificate,37.5
+2020,55 - 59,Both sexes,Leaving Certificate Completed,68.1
+2020,55 - 59,Male,Leaving Certificate Completed,74.5
+2020,55 - 59,Female,Leaving Certificate Completed,62.7
+2020,55 - 59,Both sexes,Third Level,78.6
+2020,55 - 59,Male,Third Level,83.0
+2020,55 - 59,Female,Third Level,74.7
+2020,60 - 64,Both sexes,No Leaving Certificate,42.7
+2020,60 - 64,Male,No Leaving Certificate,54.3
+2020,60 - 64,Female,No Leaving Certificate,28.6
+2020,60 - 64,Both sexes,Leaving Certificate Completed,55.0
+2020,60 - 64,Male,Leaving Certificate Completed,65.2
+2020,60 - 64,Female,Leaving Certificate Completed,45.9
+2020,60 - 64,Both sexes,Third Level,59.1
+2020,60 - 64,Male,Third Level,66.3
+2020,60 - 64,Female,Third Level,52.8
+2021,All ages,Both sexes,No Leaving Certificate,52.1
+2021,All ages,Male,No Leaving Certificate,64.6
+2021,All ages,Female,No Leaving Certificate,33.0
+2021,All ages,Both sexes,Leaving Certificate Completed,69.7
+2021,All ages,Male,Leaving Certificate Completed,77.3
+2021,All ages,Female,Leaving Certificate Completed,61.7
+2021,All ages,Both sexes,Third Level,85.2
+2021,All ages,Male,Third Level,88.7
+2021,All ages,Female,Third Level,82.2
+2021,20 - 24,Both sexes,Leaving Certificate Completed,60.8
+2021,20 - 24,Male,Leaving Certificate Completed,64.3
+2021,20 - 24,Female,Leaving Certificate Completed,56.7
+2021,20 - 24,Both sexes,Third Level,75.7
+2021,20 - 24,Male,Third Level,71.6
+2021,20 - 24,Female,Third Level,78.7
+2021,25 - 29,Both sexes,Leaving Certificate Completed,69.1
+2021,25 - 29,Male,Leaving Certificate Completed,73.4
+2021,25 - 29,Female,Leaving Certificate Completed,63.5
+2021,25 - 29,Both sexes,Third Level,89.0
+2021,25 - 29,Male,Third Level,90.6
+2021,25 - 29,Female,Third Level,87.5
+2021,30 - 34,Both sexes,Leaving Certificate Completed,73.6
+2021,30 - 34,Male,Leaving Certificate Completed,82.8
+2021,30 - 34,Female,Leaving Certificate Completed,65.3
+2021,30 - 34,Both sexes,Third Level,87.8
+2021,30 - 34,Male,Third Level,90.4
+2021,30 - 34,Female,Third Level,85.5
+2021,35 - 39,Both sexes,No Leaving Certificate,64.2
+2021,35 - 39,Male,No Leaving Certificate,77.0
+2021,35 - 39,Both sexes,Leaving Certificate Completed,72.7
+2021,35 - 39,Male,Leaving Certificate Completed,84.2
+2021,35 - 39,Female,Leaving Certificate Completed,61.4
+2021,35 - 39,Both sexes,Third Level,87.9
+2021,35 - 39,Male,Third Level,93.6
+2021,35 - 39,Female,Third Level,83.7
+2021,40 - 44,Both sexes,No Leaving Certificate,54.3
+2021,40 - 44,Male,No Leaving Certificate,65.3
+2021,40 - 44,Both sexes,Leaving Certificate Completed,77.8
+2021,40 - 44,Male,Leaving Certificate Completed,88.6
+2021,40 - 44,Female,Leaving Certificate Completed,65.9
+2021,40 - 44,Both sexes,Third Level,88.8
+2021,40 - 44,Male,Third Level,93.9
+2021,40 - 44,Female,Third Level,84.6
+2021,45 - 49,Both sexes,No Leaving Certificate,53.2
+2021,45 - 49,Male,No Leaving Certificate,65.3
+2021,45 - 49,Both sexes,Leaving Certificate Completed,75.8
+2021,45 - 49,Male,Leaving Certificate Completed,86.5
+2021,45 - 49,Female,Leaving Certificate Completed,63.5
+2021,45 - 49,Both sexes,Third Level,88.3
+2021,45 - 49,Male,Third Level,90.7
+2021,45 - 49,Female,Third Level,86.3
+2021,50 - 54,Both sexes,No Leaving Certificate,53.6
+2021,50 - 54,Male,No Leaving Certificate,72.0
+2021,50 - 54,Both sexes,Leaving Certificate Completed,74.3
+2021,50 - 54,Male,Leaving Certificate Completed,80.8
+2021,50 - 54,Female,Leaving Certificate Completed,67.8
+2021,50 - 54,Both sexes,Third Level,87.5
+2021,50 - 54,Male,Third Level,91.0
+2021,50 - 54,Female,Third Level,84.5
+2021,55 - 59,Both sexes,No Leaving Certificate,59.4
+2021,55 - 59,Male,No Leaving Certificate,69.8
+2021,55 - 59,Female,No Leaving Certificate,44.4
+2021,55 - 59,Both sexes,Leaving Certificate Completed,69.4
+2021,55 - 59,Male,Leaving Certificate Completed,75.4
+2021,55 - 59,Female,Leaving Certificate Completed,64.0
+2021,55 - 59,Both sexes,Third Level,81.1
+2021,55 - 59,Male,Third Level,86.1
+2021,55 - 59,Female,Third Level,76.7
+2021,60 - 64,Both sexes,No Leaving Certificate,39.5
+2021,60 - 64,Male,No Leaving Certificate,48.2
+2021,60 - 64,Female,No Leaving Certificate,28.8
+2021,60 - 64,Both sexes,Leaving Certificate Completed,56.6
+2021,60 - 64,Male,Leaving Certificate Completed,65.2
+2021,60 - 64,Female,Leaving Certificate Completed,48.5
+2021,60 - 64,Both sexes,Third Level,59.0
+2021,60 - 64,Male,Third Level,67.8
+2021,60 - 64,Female,Third Level,52.0
+2022,All ages,Both sexes,No Leaving Certificate,53.5
+2022,All ages,Male,No Leaving Certificate,65.8
+2022,All ages,Female,No Leaving Certificate,36.6
+2022,All ages,Both sexes,Leaving Certificate Completed,73.0
+2022,All ages,Male,Leaving Certificate Completed,80.2
+2022,All ages,Female,Leaving Certificate Completed,65.4
+2022,All ages,Both sexes,Third Level,87.4
+2022,All ages,Male,Third Level,92.0
+2022,All ages,Female,Third Level,83.5
+2022,20 - 24,Both sexes,Leaving Certificate Completed,62.4
+2022,20 - 24,Male,Leaving Certificate Completed,62.2
+2022,20 - 24,Female,Leaving Certificate Completed,62.7
+2022,20 - 24,Both sexes,Third Level,82.2
+2022,20 - 24,Male,Third Level,84.5
+2022,20 - 24,Female,Third Level,80.2
+2022,25 - 29,Both sexes,Leaving Certificate Completed,72.8
+2022,25 - 29,Male,Leaving Certificate Completed,76.5
+2022,25 - 29,Female,Leaving Certificate Completed,67.9
+2022,25 - 29,Both sexes,Third Level,91.2
+2022,25 - 29,Male,Third Level,92.9
+2022,25 - 29,Female,Third Level,89.7
+2022,30 - 34,Both sexes,Leaving Certificate Completed,74.2
+2022,30 - 34,Male,Leaving Certificate Completed,85.3
+2022,30 - 34,Female,Leaving Certificate Completed,63.7
+2022,30 - 34,Both sexes,Third Level,90.0
+2022,30 - 34,Male,Third Level,92.2
+2022,30 - 34,Female,Third Level,88.0
+2022,35 - 39,Both sexes,No Leaving Certificate,58.7
+2022,35 - 39,Male,No Leaving Certificate,75.3
+2022,35 - 39,Both sexes,Leaving Certificate Completed,79.0
+2022,35 - 39,Male,Leaving Certificate Completed,90.0
+2022,35 - 39,Female,Leaving Certificate Completed,67.1
+2022,35 - 39,Both sexes,Third Level,88.7
+2022,35 - 39,Male,Third Level,94.9
+2022,35 - 39,Female,Third Level,84.0
+2022,40 - 44,Both sexes,No Leaving Certificate,59.8
+2022,40 - 44,Male,No Leaving Certificate,66.0
+2022,40 - 44,Both sexes,Leaving Certificate Completed,79.8
+2022,40 - 44,Male,Leaving Certificate Completed,89.9
+2022,40 - 44,Female,Leaving Certificate Completed,67.8
+2022,40 - 44,Both sexes,Third Level,89.8
+2022,40 - 44,Male,Third Level,95.8
+2022,40 - 44,Female,Third Level,85.0
+2022,45 - 49,Both sexes,No Leaving Certificate,45.6
+2022,45 - 49,Male,No Leaving Certificate,60.9
+2022,45 - 49,Both sexes,Leaving Certificate Completed,84.4
+2022,45 - 49,Male,Leaving Certificate Completed,90.3
+2022,45 - 49,Female,Leaving Certificate Completed,77.0
+2022,45 - 49,Both sexes,Third Level,89.8
+2022,45 - 49,Male,Third Level,93.1
+2022,45 - 49,Female,Third Level,87.3
+2022,50 - 54,Both sexes,No Leaving Certificate,58.7
+2022,50 - 54,Male,No Leaving Certificate,75.6
+2022,50 - 54,Female,No Leaving Certificate,34.7
+2022,50 - 54,Both sexes,Leaving Certificate Completed,78.0
+2022,50 - 54,Male,Leaving Certificate Completed,85.5
+2022,50 - 54,Female,Leaving Certificate Completed,70.6
+2022,50 - 54,Both sexes,Third Level,89.5
+2022,50 - 54,Male,Third Level,97.4
+2022,50 - 54,Female,Third Level,82.3
+2022,55 - 59,Both sexes,No Leaving Certificate,62.4
+2022,55 - 59,Male,No Leaving Certificate,69.5
+2022,55 - 59,Female,No Leaving Certificate,51.5
+2022,55 - 59,Both sexes,Leaving Certificate Completed,71.9
+2022,55 - 59,Male,Leaving Certificate Completed,80.6
+2022,55 - 59,Female,Leaving Certificate Completed,64.3
+2022,55 - 59,Both sexes,Third Level,85.7
+2022,55 - 59,Male,Third Level,91.7
+2022,55 - 59,Female,Third Level,80.9
+2022,60 - 64,Both sexes,No Leaving Certificate,46.8
+2022,60 - 64,Male,No Leaving Certificate,62.4
+2022,60 - 64,Female,No Leaving Certificate,26.0
+2022,60 - 64,Both sexes,Leaving Certificate Completed,59.7
+2022,60 - 64,Male,Leaving Certificate Completed,70.8
+2022,60 - 64,Female,Leaving Certificate Completed,50.1
+2022,60 - 64,Both sexes,Third Level,63.8
+2022,60 - 64,Male,Third Level,71.0
+2022,60 - 64,Female,Third Level,57.4
+2023,All ages,Both sexes,No Leaving Certificate,57.9
+2023,All ages,Male,No Leaving Certificate,69.5
+2023,All ages,Female,No Leaving Certificate,40.1
+2023,All ages,Both sexes,Leaving Certificate Completed,73.9
+2023,All ages,Male,Leaving Certificate Completed,81.7
+2023,All ages,Female,Leaving Certificate Completed,65.1
+2023,All ages,Both sexes,Third Level,87.1
+2023,All ages,Male,Third Level,91.3
+2023,All ages,Female,Third Level,83.7
+2023,20 - 24,Both sexes,Leaving Certificate Completed,68.5
+2023,20 - 24,Male,Leaving Certificate Completed,69.5
+2023,20 - 24,Female,Leaving Certificate Completed,67.2
+2023,20 - 24,Both sexes,Third Level,83.1
+2023,20 - 24,Male,Third Level,84.8
+2023,20 - 24,Female,Third Level,81.9
+2023,25 - 29,Both sexes,Leaving Certificate Completed,75.5
+2023,25 - 29,Male,Leaving Certificate Completed,75.7
+2023,25 - 29,Female,Leaving Certificate Completed,75.1
+2023,25 - 29,Both sexes,Third Level,88.3
+2023,25 - 29,Male,Third Level,90.0
+2023,25 - 29,Female,Third Level,86.9
+2023,30 - 34,Both sexes,Leaving Certificate Completed,75.2
+2023,30 - 34,Male,Leaving Certificate Completed,88.3
+2023,30 - 34,Female,Leaving Certificate Completed,60.2
+2023,30 - 34,Both sexes,Third Level,90.0
+2023,30 - 34,Male,Third Level,92.3
+2023,30 - 34,Female,Third Level,88.0
+2023,35 - 39,Both sexes,No Leaving Certificate,48.8
+2023,35 - 39,Both sexes,Leaving Certificate Completed,75.0
+2023,35 - 39,Male,Leaving Certificate Completed,86.0
+2023,35 - 39,Female,Leaving Certificate Completed,60.5
+2023,35 - 39,Both sexes,Third Level,90.8
+2023,35 - 39,Male,Third Level,96.7
+2023,35 - 39,Female,Third Level,86.6
+2023,40 - 44,Both sexes,No Leaving Certificate,56.9
+2023,40 - 44,Male,No Leaving Certificate,72.0
+2023,40 - 44,Both sexes,Leaving Certificate Completed,84.3
+2023,40 - 44,Male,Leaving Certificate Completed,90.4
+2023,40 - 44,Female,Leaving Certificate Completed,77.0
+2023,40 - 44,Both sexes,Third Level,90.8
+2023,40 - 44,Male,Third Level,95.1
+2023,40 - 44,Female,Third Level,87.4
+2023,45 - 49,Both sexes,No Leaving Certificate,61.9
+2023,45 - 49,Male,No Leaving Certificate,79.0
+2023,45 - 49,Both sexes,Leaving Certificate Completed,84.0
+2023,45 - 49,Male,Leaving Certificate Completed,91.3
+2023,45 - 49,Female,Leaving Certificate Completed,73.5
+2023,45 - 49,Both sexes,Third Level,88.5
+2023,45 - 49,Male,Third Level,93.2
+2023,45 - 49,Female,Third Level,84.9
+2023,50 - 54,Both sexes,No Leaving Certificate,59.3
+2023,50 - 54,Male,No Leaving Certificate,62.9
+2023,50 - 54,Female,No Leaving Certificate,51.8
+2023,50 - 54,Both sexes,Leaving Certificate Completed,76.4
+2023,50 - 54,Male,Leaving Certificate Completed,82.6
+2023,50 - 54,Female,Leaving Certificate Completed,70.8
+2023,50 - 54,Both sexes,Third Level,89.1
+2023,50 - 54,Male,Third Level,94.8
+2023,50 - 54,Female,Third Level,83.8
+2023,55 - 59,Both sexes,No Leaving Certificate,66.8
+2023,55 - 59,Male,No Leaving Certificate,76.2
+2023,55 - 59,Female,No Leaving Certificate,52.8
+2023,55 - 59,Both sexes,Leaving Certificate Completed,68.4
+2023,55 - 59,Male,Leaving Certificate Completed,84.5
+2023,55 - 59,Female,Leaving Certificate Completed,55.9
+2023,55 - 59,Both sexes,Third Level,83.7
+2023,55 - 59,Male,Third Level,89.1
+2023,55 - 59,Female,Third Level,78.5
+2023,60 - 64,Both sexes,No Leaving Certificate,57.6
+2023,60 - 64,Male,No Leaving Certificate,66.0
+2023,60 - 64,Female,No Leaving Certificate,46.5
+2023,60 - 64,Both sexes,Leaving Certificate Completed,61.7
+2023,60 - 64,Male,Leaving Certificate Completed,76.4
+2023,60 - 64,Female,Leaving Certificate Completed,49.1
+2023,60 - 64,Both sexes,Third Level,63.3
+2023,60 - 64,Male,Third Level,70.1
+2023,60 - 64,Female,Third Level,57.2
+2024,All ages,Both sexes,No Leaving Certificate,54.7
+2024,All ages,Male,No Leaving Certificate,64.3
+2024,All ages,Female,No Leaving Certificate,39.5
+2024,All ages,Both sexes,Leaving Certificate Completed,75.5
+2024,All ages,Male,Leaving Certificate Completed,82.6
+2024,All ages,Female,Leaving Certificate Completed,67.9
+2024,All ages,Both sexes,Third Level,87.1
+2024,All ages,Male,Third Level,90.3
+2024,All ages,Female,Third Level,84.5
+2024,20 - 24,Both sexes,Leaving Certificate Completed,67.4
+2024,20 - 24,Male,Leaving Certificate Completed,71.0
+2024,20 - 24,Female,Leaving Certificate Completed,63.4
+2024,20 - 24,Both sexes,Third Level,81.1
+2024,20 - 24,Male,Third Level,77.8
+2024,20 - 24,Female,Third Level,83.8
+2024,25 - 29,Both sexes,Leaving Certificate Completed,76.7
+2024,25 - 29,Male,Leaving Certificate Completed,82.3
+2024,25 - 29,Female,Leaving Certificate Completed,69.5
+2024,25 - 29,Both sexes,Third Level,89.8
+2024,25 - 29,Male,Third Level,91.9
+2024,25 - 29,Female,Third Level,87.9
+2024,30 - 34,Both sexes,Leaving Certificate Completed,77.1
+2024,30 - 34,Male,Leaving Certificate Completed,81.1
+2024,30 - 34,Female,Leaving Certificate Completed,72.3
+2024,30 - 34,Both sexes,Third Level,89.5
+2024,30 - 34,Male,Third Level,92.7
+2024,30 - 34,Female,Third Level,86.7
+2024,35 - 39,Both sexes,Leaving Certificate Completed,81.7
+2024,35 - 39,Male,Leaving Certificate Completed,89.4
+2024,35 - 39,Female,Leaving Certificate Completed,73.8
+2024,35 - 39,Both sexes,Third Level,90.2
+2024,35 - 39,Male,Third Level,93.9
+2024,35 - 39,Female,Third Level,87.2
+2024,40 - 44,Both sexes,No Leaving Certificate,55.6
+2024,40 - 44,Male,No Leaving Certificate,67.1
+2024,40 - 44,Both sexes,Leaving Certificate Completed,84.1
+2024,40 - 44,Male,Leaving Certificate Completed,94.4
+2024,40 - 44,Female,Leaving Certificate Completed,72.8
+2024,40 - 44,Both sexes,Third Level,89.1
+2024,40 - 44,Male,Third Level,93.3
+2024,40 - 44,Female,Third Level,85.8
+2024,45 - 49,Both sexes,No Leaving Certificate,63.0
+2024,45 - 49,Male,No Leaving Certificate,72.6
+2024,45 - 49,Both sexes,Leaving Certificate Completed,83.4
+2024,45 - 49,Male,Leaving Certificate Completed,90.3
+2024,45 - 49,Female,Leaving Certificate Completed,75.4
+2024,45 - 49,Both sexes,Third Level,90.0
+2024,45 - 49,Male,Third Level,93.7
+2024,45 - 49,Female,Third Level,86.9
+2024,50 - 54,Both sexes,No Leaving Certificate,71.1
+2024,50 - 54,Male,No Leaving Certificate,80.5
+2024,50 - 54,Female,No Leaving Certificate,53.7
+2024,50 - 54,Both sexes,Leaving Certificate Completed,77.5
+2024,50 - 54,Male,Leaving Certificate Completed,83.1
+2024,50 - 54,Female,Leaving Certificate Completed,71.6
+2024,50 - 54,Both sexes,Third Level,89.3
+2024,50 - 54,Male,Third Level,94.4
+2024,50 - 54,Female,Third Level,85.0
+2024,55 - 59,Both sexes,No Leaving Certificate,56.1
+2024,55 - 59,Male,No Leaving Certificate,69.2
+2024,55 - 59,Female,No Leaving Certificate,38.8
+2024,55 - 59,Both sexes,Leaving Certificate Completed,75.9
+2024,55 - 59,Male,Leaving Certificate Completed,85.1
+2024,55 - 59,Female,Leaving Certificate Completed,66.9
+2024,55 - 59,Both sexes,Third Level,85.3
+2024,55 - 59,Male,Third Level,86.4
+2024,55 - 59,Female,Third Level,84.3
+2024,60 - 64,Both sexes,No Leaving Certificate,49.4
+2024,60 - 64,Male,No Leaving Certificate,58.7
+2024,60 - 64,Female,No Leaving Certificate,35.7
+2024,60 - 64,Both sexes,Leaving Certificate Completed,60.3
+2024,60 - 64,Male,Leaving Certificate Completed,72.6
+2024,60 - 64,Female,Leaving Certificate Completed,50.5
+2024,60 - 64,Both sexes,Third Level,65.0
+2024,60 - 64,Male,Third Level,70.3
+2024,60 - 64,Female,Third Level,60.6
